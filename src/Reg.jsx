@@ -19,7 +19,7 @@ function Reg()
       {
         //  const res=await axios.post("http://localhost:8080/reg",data)
         const res = await axios.post(
-        "https://cseghrender-6ll9.onrender.com/register",
+        "https://cabsystemsms-lq1c.onrender.com",
         data
       )
          alert(res.data)
